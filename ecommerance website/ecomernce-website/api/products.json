@@ -1,0 +1,109 @@
+  [
+    {
+        "id" : 1,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img1.png"
+
+    },
+
+    {
+        "id" : 2,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img3.png"
+
+    },
+
+    {
+        "id" : 3,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img2.png"
+
+    },
+
+    {
+        "id" : 4,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img4.png"
+
+    },
+    {
+        "id" : 5,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img5.png"
+
+    },
+    {
+        "id" : 6,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img6.png"
+
+    },
+
+    {
+        "id" : 7,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img7.png"
+
+    },
+
+    {
+        "id" : 8,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img8.png"
+
+    },
+
+    {
+    "id" : 9,
+        "name" : "Laptop",
+        "catagery" : "Computer",
+        "brand" : "total brands",
+        "price" : 999.99,
+        "stock" : 50,
+        "description" : "Pwerful Laptop with quad core i5 processor , 8GB RAM ,256FB SSD ",
+        "img" : "public/images/img9.png"
+
+}
+
+
+  ]

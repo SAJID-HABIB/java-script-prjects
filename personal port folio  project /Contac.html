@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>my port folio website</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="sideBar sideBarGo">
+        <nav>
+          <ul>
+            <li><a href="/home.html">Home</a></li>
+            <li><a href="/intro.html">my intro</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+            <li><a href="/Contac.html">Contact me</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="main">
+        <div class="hamBarger">
+          <img src="ham.png" class="ham" alt="/" width="23px" />
+          <img src="crossImg.png" class="cross" alt="/" width="23px" />
+        </div>
+        <div class="ContacForm">
+          <h1>Contact me for work/gernal inqury</h1>
+          <form action="">
+            <div class="mb-3 row">
+              <label for="clientEmail" class="col-sm-2 col-form-label"
+                >name</label
+              >
+              <input
+                type="name"
+                class="form-control-plaintext"
+                id="clientEmail"
+                placeholder="enter Name"
+              />
+            </div>
+            <div class="mb-3 row">
+              <label for="clientEmail" class="col-sm-2 col-form-label"
+                >email address</label
+              >
+              <input
+                type="email"
+                class="form-control-plaintext"
+                id="clientEmail"
+                placeholder="email"
+              />
+            </div>
+            <div class="col-sm-10" id="emailHelp">
+              i will never share your email & phone Number
+            </div>
+            <div class="mb-3 row">
+              <label for="clientPhone" class="col-sm-2 col-form-label"
+                >phone</label
+              >
+              <input
+                type="inquary"
+                class="form-control"
+                id="clientPhone"
+                placeholder="phone No"
+              />
+              <div class="col-sm-10"></div>
+            </div>
+            <div class="mb-3 row">
+              <label for="clientPhone" class="col-sm-2 col-form-label"
+                >inqury</label
+              >
+              <input
+                type="phone"
+                class="form-control"
+                id="clientPhone"
+                placeholder="inqury"
+              />
+              <div class="col-sm-10"></div>
+            </div>
+
+            <div class="mb-3 row" id="form-Check">
+              <label for="isclient" class="col-sm-2 col-form-label"
+                >i want you to work wit me
+              </label>
+              <input type="checkbox" class="form-control" id="isclient" />
+              <div class="col-sm-10"></div>
+            </div>
+            <button type="submit" class="btn">submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
