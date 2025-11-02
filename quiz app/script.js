@@ -4,9 +4,9 @@ const quiz = {
         {
             question: "What is the capital of France?",
             options: [
+                 { TeText: "Madrid", isCorrect: false },
                 { Text: "Berlin", isCorrect: false },
-                { Text: "Madrid", isCorrect: false },
-                { Text: "Paris", isCorrect: true },
+                {xt: "Paris", isCorrect: true },
                 { Text: "Rome", isCorrect: false }
             ]
         },
